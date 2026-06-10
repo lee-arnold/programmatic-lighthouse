@@ -1,0 +1,11 @@
+{
+  "runs": 10,
+  "baseUrl": "https://www.thenewsagents.co.uk",
+  "pages": {
+    "homepage": "/",
+    "sectional": "/elon-musk/",
+    "article": "/article/it-cant-be-right-for-reform-to-have-gb-news-as-its-own-tv-channel-5HjdWTw_2/",
+    "search": "/search/",
+    "more": "/content-lists/2MjMjL/"
+  }
+}
